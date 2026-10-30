@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **nnpavaniramanji@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1gp6IjkrCVLa7T4CZnF5KqQc2_IpSE5ui/view?usp=sharing](https://drive.google.com/file/d/1gp6IjkrCVLa7T4CZnF5KqQc2_IpSE5ui/view?usp=sharing)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1zIm0SaM7KYr5KPpxKs5YYrcOEYMwZOJd/view?usp=sharing](https://drive.google.com/file/d/1zIm0SaM7KYr5KPpxKs5YYrcOEYMwZOJd/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
